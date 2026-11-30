@@ -2,9 +2,6 @@ package com.example.thirtydays.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Палитра Material 3: индиго (основной), сиреневый (дополнительный), розово-лиловый (акцент).
-// Базовый цвет #4355B9, оттенки подобраны по схеме Tonal Spot.
-
 val primaryLight = Color(0xFF4355B9)
 val onPrimaryLight = Color(0xFFFFFFFF)
 val primaryContainerLight = Color(0xFFDEE0FF)

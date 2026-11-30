@@ -28,7 +28,7 @@ class DessertViewModelTest {
 
     @Test
     fun dessertViewModel_EnoughDessertsSold_NextDessertShown() {
-        // Second dessert starts being produced after desserts[1].startProductionAmount sales
+
         repeat(desserts[1].startProductionAmount) { viewModel.onDessertClicked() }
 
         val uiState = viewModel.dessertUiState.value
