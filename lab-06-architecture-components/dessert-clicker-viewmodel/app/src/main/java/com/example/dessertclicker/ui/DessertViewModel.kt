@@ -24,10 +24,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 
-/**
- * ViewModel that holds the Dessert Clicker app data and logic. The state survives configuration
- * changes, so the Activity no longer has to save it with rememberSaveable.
- */
 class DessertViewModel(
     private val desserts: List<Dessert> = Datasource.dessertList
 ) : ViewModel() {
@@ -35,9 +31,6 @@ class DessertViewModel(
     private val _dessertUiState = MutableStateFlow(DessertUiState())
     val dessertUiState: StateFlow<DessertUiState> = _dessertUiState.asStateFlow()
 
-    /**
-     * Sells the current dessert: updates revenue and sold count and picks the next dessert to show.
-     */
     fun onDessertClicked() {
         _dessertUiState.update { currentState ->
             val dessertsSold = currentState.dessertsSold + 1
@@ -52,19 +45,13 @@ class DessertViewModel(
         }
     }
 
-    /**
-     * Determine which dessert to show.
-     */
     private fun determineDessertIndex(dessertsSold: Int): Int {
         var dessertIndex = 0
         for (index in desserts.indices) {
             if (dessertsSold >= desserts[index].startProductionAmount) {
                 dessertIndex = index
             } else {
-                // The list of desserts is sorted by startProductionAmount. As you sell more
-                // desserts, you'll start producing more expensive desserts as determined by
-                // startProductionAmount. We know to break as soon as we see a dessert whose
-                // "startProductionAmount" is greater than the amount sold.
+
                 break
             }
         }

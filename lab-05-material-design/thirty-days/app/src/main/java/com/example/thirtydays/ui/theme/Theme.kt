@@ -89,7 +89,7 @@ private val DarkColors = darkColorScheme(
 @Composable
 fun ThirtyDaysTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
-    // Динамические цвета (Android 12+) выключены, чтобы сохранить фирменную палитру
+
     dynamicColor: Boolean = false,
     content: @Composable () -> Unit
 ) {

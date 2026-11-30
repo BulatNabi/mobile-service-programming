@@ -33,9 +33,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-/**
- * Корневой composable: Scaffold с верхней панелью и списком героев.
- */
 @Composable
 fun SuperheroesApp() {
     Scaffold(
@@ -48,9 +45,6 @@ fun SuperheroesApp() {
     }
 }
 
-/**
- * Верхняя панель с названием приложения по центру, стиль displayLarge.
- */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun TopAppBar(modifier: Modifier = Modifier) {

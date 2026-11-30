@@ -54,9 +54,6 @@ import com.example.thirtydays.data.TipsRepository
 import com.example.thirtydays.model.Tip
 import com.example.thirtydays.ui.theme.ThirtyDaysTheme
 
-/**
- * Прокручиваемый список из 30 советов.
- */
 @Composable
 fun TipsList(
     tips: List<Tip>,
@@ -77,11 +74,6 @@ fun TipsList(
     }
 }
 
-/**
- * Карточка совета: метка дня, заголовок, иллюстрация и описание.
- * Нажатие на карточку раскрывает или скрывает подробное описание
- * (spring-анимация размера, fade + expand для текста, поворот стрелки).
- */
 @Composable
 fun TipCard(tip: Tip, modifier: Modifier = Modifier) {
     var expanded by rememberSaveable { mutableStateOf(false) }
@@ -144,9 +136,6 @@ fun TipCard(tip: Tip, modifier: Modifier = Modifier) {
     }
 }
 
-/**
- * Метка «День N» в цвете primary.
- */
 @Composable
 fun DayBadge(day: Int, modifier: Modifier = Modifier) {
     Box(
@@ -163,11 +152,6 @@ fun DayBadge(day: Int, modifier: Modifier = Modifier) {
     }
 }
 
-/**
- * Иллюстрация совета: крупный символ на градиенте из цветов темы
- * с декоративными кругами. Цвета чередуются от дня к дню и меняются вместе
- * с темой (светлая/тёмная). Изображение декоративное: смысл передаёт заголовок.
- */
 @Composable
 fun TipIllustration(tip: Tip, modifier: Modifier = Modifier) {
     val scheme = MaterialTheme.colorScheme

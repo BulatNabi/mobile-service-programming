@@ -70,7 +70,6 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.dessertclicker.ui.DessertViewModel
 import com.example.dessertclicker.ui.theme.DessertClickerTheme
 
-// Tag for logging
 private const val TAG = "MainActivity"
 
 class MainActivity : ComponentActivity() {
@@ -80,7 +79,7 @@ class MainActivity : ComponentActivity() {
         Log.d(TAG, "onCreate Called")
         setContent {
             DessertClickerTheme {
-                // A surface container using the 'background' color from the theme
+
                 Surface(
                     modifier = Modifier
                         .fillMaxSize()
@@ -123,9 +122,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-/**
- * Share desserts sold information using ACTION_SEND intent
- */
 private fun shareSoldDessertsInformation(intentContext: Context, dessertsSold: Int, revenue: Int) {
     val sendIntent = Intent().apply {
         action = Intent.ACTION_SEND
