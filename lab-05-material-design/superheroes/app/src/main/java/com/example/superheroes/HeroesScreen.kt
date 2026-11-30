@@ -32,9 +32,6 @@ import com.example.superheroes.model.Hero
 import com.example.superheroes.model.HeroesRepository
 import com.example.superheroes.ui.theme.SuperheroesTheme
 
-/**
- * Список супергероев: между карточками 8 dp, отступ по бокам 16 dp.
- */
 @Composable
 fun HeroesList(
     heroes: List<Hero>,
@@ -55,11 +52,6 @@ fun HeroesList(
     }
 }
 
-/**
- * Элемент списка по спецификации: Card с elevation 2 dp и скруглением 16 dp,
- * высота 72 dp при внутренних отступах 16 dp, картинка 72 dp со скруглением 8 dp
- * и отступом 16 dp от текста.
- */
 @Composable
 fun HeroListItem(
     hero: Hero,

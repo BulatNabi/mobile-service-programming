@@ -19,9 +19,6 @@ package com.example.dessertclicker.ui
 import androidx.annotation.DrawableRes
 import com.example.dessertclicker.data.Datasource
 
-/**
- * Data class that holds all the data that drives the Dessert Clicker UI
- */
 data class DessertUiState(
     val currentDessertIndex: Int = 0,
     val dessertsSold: Int = 0,
