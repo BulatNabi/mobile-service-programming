@@ -75,10 +75,6 @@ import com.example.sports.model.Sport
 import com.example.sports.ui.theme.SportsTheme
 import com.example.sports.utils.SportsContentType
 
-/**
- * Main composable that serves as container
- * which displays content according to [uiState] and [windowSize]
- */
 @Composable
 fun SportsApp(
     windowSize: WindowWidthSizeClass,
@@ -136,9 +132,6 @@ fun SportsApp(
     }
 }
 
-/**
- * Composable that displays the topBar and displays back button if back navigation is possible.
- */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun SportsAppBar(
@@ -147,7 +140,7 @@ fun SportsAppBar(
     contentType: SportsContentType,
     modifier: Modifier = Modifier
 ) {
-    // In the list-and-detail layout the list is always visible, so it acts as the list page
+
     val isShowingListPage =
         isShowingListPage || contentType == SportsContentType.ListAndDetail
     TopAppBar(
@@ -280,10 +273,6 @@ private fun SportsList(
     }
 }
 
-/**
- * Layout for expanded screens: the list of sports and the details of the selected sport are shown
- * side by side. The back button closes the app because there is no separate list page here.
- */
 @Composable
 fun SportsListAndDetails(
     sports: List<Sport>,

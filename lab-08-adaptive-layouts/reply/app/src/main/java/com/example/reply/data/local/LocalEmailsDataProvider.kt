@@ -19,10 +19,6 @@ import com.example.reply.R
 import com.example.reply.data.Email
 import com.example.reply.data.MailboxType
 
-/**
- * A static data store of [Email]s.
- */
-
 object LocalEmailsDataProvider {
 
     val allEmails = listOf(
@@ -127,9 +123,6 @@ object LocalEmailsDataProvider {
         )
     )
 
-    /**
-     * Get an [Email] with the given [id].
-     */
     fun get(id: Long): Email? {
         return allEmails.firstOrNull { it.id == id }
     }

@@ -35,10 +35,6 @@ import java.util.Locale
 
 class CupcakeScreenNavigationTest {
 
-    /**
-     * Note: To access to an empty activity, the code uses ComponentActivity instead of
-     * MainActivity.
-     */
     @get:Rule
     val composeTestRule = createAndroidComposeRule<ComponentActivity>()
 

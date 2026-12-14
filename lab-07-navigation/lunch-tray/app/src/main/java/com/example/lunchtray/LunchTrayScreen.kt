@@ -50,9 +50,6 @@ import com.example.lunchtray.ui.OrderViewModel
 import com.example.lunchtray.ui.SideDishMenuScreen
 import com.example.lunchtray.ui.StartOrderScreen
 
-/**
- * Screens of the Lunch Tray app, each one with the title shown in the app bar
- */
 enum class LunchTrayScreen(@StringRes val title: Int) {
     Start(title = R.string.app_name),
     Entree(title = R.string.choose_entree),
@@ -61,10 +58,6 @@ enum class LunchTrayScreen(@StringRes val title: Int) {
     Checkout(title = R.string.order_checkout)
 }
 
-/**
- * App bar that shows the title of the current screen and an Up button if back navigation is
- * possible
- */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LunchTrayAppBar(
@@ -96,13 +89,12 @@ fun LunchTrayAppBar(
 fun LunchTrayApp(
     navController: NavHostController = rememberNavController()
 ) {
-    // Name of the current screen, taken from the back stack
+
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentScreen = LunchTrayScreen.valueOf(
         backStackEntry?.destination?.route ?: LunchTrayScreen.Start.name
     )
 
-    // Create ViewModel
     val viewModel: OrderViewModel = viewModel()
 
     Scaffold(
@@ -116,7 +108,6 @@ fun LunchTrayApp(
     ) { innerPadding ->
         val uiState by viewModel.uiState.collectAsState()
 
-        // Returns to the Start screen and clears the order
         val cancelOrderAndNavigateToStart: () -> Unit = {
             viewModel.resetOrder()
             navController.popBackStack(LunchTrayScreen.Start.name, inclusive = false)
@@ -182,7 +173,7 @@ fun LunchTrayApp(
             composable(route = LunchTrayScreen.Checkout.name) {
                 CheckoutScreen(
                     orderUiState = uiState,
-                    // Submitting the order also returns to the Start screen with an empty order
+
                     onNextButtonClicked = cancelOrderAndNavigateToStart,
                     onCancelButtonClicked = cancelOrderAndNavigateToStart,
                     modifier = Modifier

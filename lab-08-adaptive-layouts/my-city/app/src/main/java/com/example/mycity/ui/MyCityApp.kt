@@ -47,12 +47,6 @@ import com.example.mycity.model.Category
 import com.example.mycity.model.Place
 import com.example.mycity.ui.theme.MyCityTheme
 
-/**
- * Root composable. The layout depends on the window width:
- * - compact: NavHost with three screens (categories -> places -> details);
- * - medium: categories in a navigation rail, NavHost with places -> details;
- * - expanded: categories in a permanent navigation drawer, places and details side by side.
- */
 @Composable
 fun MyCityApp(
     windowSize: WindowWidthSizeClass,
@@ -81,9 +75,6 @@ fun MyCityApp(
     }
 }
 
-/**
- * Compact and medium layouts, where screens are switched by the Navigation component
- */
 @Composable
 private fun CityNavigationApp(
     uiState: CityUiState,
@@ -292,9 +283,6 @@ private fun CategoriesDrawerContent(
     }
 }
 
-/**
- * Scaffold padding plus some space above the first and below the last item of a list
- */
 @Composable
 private fun PaddingValues.withVerticalSpacing(): PaddingValues {
     val layoutDirection = LocalLayoutDirection.current

@@ -42,20 +42,16 @@ class MyCityAppTest {
         setApp(WindowWidthSizeClass.Compact)
         val place = LocalPlacesDataProvider.getPlaces(Category.Museums).first()
 
-        // Categories screen without Up button
         onNodeWithStringId(Category.Museums.title).assertIsDisplayed()
         composeTestRule.onNodeWithContentDescription(string(R.string.back_button))
             .assertDoesNotExist()
 
-        // Category -> places
         onNodeWithStringId(Category.Museums.title).performClick()
         onNodeWithStringId(place.shortDescription).assertIsDisplayed()
 
-        // Place -> details
         onNodeWithStringId(place.name).performClick()
         onNodeWithStringId(place.address).assertIsDisplayed()
 
-        // Up -> places
         composeTestRule.onNodeWithContentDescription(string(R.string.back_button)).performClick()
         onNodeWithStringId(place.shortDescription).assertIsDisplayed()
     }
@@ -76,11 +72,6 @@ class MyCityAppTest {
         onNodeWithStringId(place.name).assertIsDisplayed()
     }
 
-    /**
-     * Needs a device that is at least 840dp wide (tablet emulator, or a phone emulator with
-     * `adb shell wm size 2560x1600` and `adb shell wm density 240`), otherwise the details pane
-     * does not fit on the screen.
-     */
     @Test
     fun expandedDevice_usesNavigationDrawerAndShowsListAndDetails() {
         setApp(WindowWidthSizeClass.Expanded)
@@ -90,7 +81,6 @@ class MyCityAppTest {
         composeTestRule.onAllNodesWithText(string(Category.Food.title)).onFirst().performClick()
         onNodeWithStringId(place.name).performClick()
 
-        // The list is still visible next to the details pane
         onNodeWithStringId(place.shortDescription).assertIsDisplayed()
         composeTestRule.onNodeWithTag(string(R.string.details_pane)).assertIsDisplayed()
         onNodeWithStringId(place.description).assertExists()

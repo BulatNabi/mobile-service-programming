@@ -59,10 +59,6 @@ import com.example.mycity.ui.theme.gradient
 
 private val ContentMaxWidth = 720.dp
 
-/**
- * Top app bar with the title of the current screen and an Up button when back navigation is
- * possible
- */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun CityTopAppBar(
@@ -94,9 +90,6 @@ fun CityTopAppBar(
     )
 }
 
-/**
- * Illustration of a category or a place: a white icon on the category gradient
- */
 @Composable
 fun CityIllustration(
     category: Category,
@@ -120,9 +113,6 @@ fun CityIllustration(
     }
 }
 
-/**
- * First screen on phones: the list of categories
- */
 @Composable
 fun CategoriesScreen(
     categories: List<Category>,
@@ -216,10 +206,6 @@ private fun CategoryCard(
     }
 }
 
-/**
- * List of recommendations of one category. [selectedPlace] is highlighted when the list is
- * shown next to the details pane.
- */
 @Composable
 fun PlacesList(
     places: List<Place>,
@@ -297,9 +283,6 @@ private fun PlaceCard(
     }
 }
 
-/**
- * Details of a recommendation: illustration, category, name, address and description
- */
 @Composable
 fun PlaceDetails(
     place: Place,

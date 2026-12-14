@@ -10,9 +10,6 @@ import androidx.compose.material.icons.filled.Tour
 import androidx.compose.ui.graphics.vector.ImageVector
 import com.example.mycity.R
 
-/**
- * Category of recommendations shown on the first screen
- */
 enum class Category(
     @StringRes val title: Int,
     @StringRes val shortTitle: Int,
@@ -51,9 +48,6 @@ enum class Category(
     ),
 }
 
-/**
- * A recommended place (or, for [Category.Food], a dish) in the city
- */
 data class Place(
     val id: Int,
     val category: Category,
