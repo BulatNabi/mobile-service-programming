@@ -19,9 +19,6 @@ package com.example.sports.model
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 
-/**
- * Data model for Sport
- */
 data class Sport(
     val id: Int,
     @StringRes val titleResourceId: Int,

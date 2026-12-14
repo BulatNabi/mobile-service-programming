@@ -29,13 +29,10 @@ import com.example.mycity.R
 import com.example.mycity.model.Category
 import com.example.mycity.model.Place
 
-/**
- * Local source of the city recommendations
- */
 object LocalPlacesDataProvider {
 
     val allPlaces: List<Place> = listOf(
-        // Sights
+
         Place(
             id = 1,
             category = Category.Sights,
@@ -81,7 +78,7 @@ object LocalPlacesDataProvider {
             description = R.string.farmers_palace_description,
             icon = Icons.Filled.Villa,
         ),
-        // Museums
+
         Place(
             id = 6,
             category = Category.Museums,
@@ -127,7 +124,7 @@ object LocalPlacesDataProvider {
             description = R.string.chak_chak_museum_description,
             icon = Icons.Filled.EmojiFoodBeverage,
         ),
-        // Parks and embankments
+
         Place(
             id = 11,
             category = Category.Parks,
@@ -164,7 +161,7 @@ object LocalPlacesDataProvider {
             description = R.string.gorky_park_description,
             icon = Icons.Filled.Forest,
         ),
-        // Tatar cuisine
+
         Place(
             id = 15,
             category = Category.Food,
@@ -210,7 +207,7 @@ object LocalPlacesDataProvider {
             description = R.string.talkysh_description,
             icon = Icons.Filled.Icecream,
         ),
-        // Theaters and circus
+
         Place(
             id = 20,
             category = Category.Theaters,

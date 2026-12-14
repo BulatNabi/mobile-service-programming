@@ -75,7 +75,7 @@ fun BaseMenuScreen(
             selectedItemName = selectedItemName,
             onCancelButtonClicked = onCancelButtonClicked,
             onNextButtonClicked = {
-                // Assert not null bc next button is not enabled unless selectedItem is not null.
+
                 onNextButtonClicked()
             },
             modifier = Modifier.fillMaxWidth().padding(dimensionResource(R.dimen.padding_medium))
@@ -137,7 +137,7 @@ fun MenuScreenButtonGroup(
         }
         Button(
             modifier = Modifier.weight(1f),
-            // the button is enabled when the user makes a selection
+
             enabled = selectedItemName.isNotEmpty(),
             onClick = onNextButtonClicked
         ) {

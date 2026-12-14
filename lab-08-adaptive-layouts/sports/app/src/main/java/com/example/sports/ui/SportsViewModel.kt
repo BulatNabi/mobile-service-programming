@@ -23,9 +23,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update
 
-/**
- * View Model for Sports app
- */
 class SportsViewModel : ViewModel() {
 
     private val _uiState = MutableStateFlow(
@@ -49,7 +46,6 @@ class SportsViewModel : ViewModel() {
             it.copy(isShowingListPage = true)
         }
     }
-
 
     fun navigateToDetailPage() {
         _uiState.update {

@@ -96,10 +96,6 @@ fun MyCityTheme(
     )
 }
 
-/**
- * Gradient used for the illustrations of a category and its places. The colors are the same in
- * light and dark theme, white icons are drawn on top of them.
- */
 fun Category.gradient(): Brush = Brush.linearGradient(
     when (this) {
         Category.Sights -> listOf(Color(0xFF0E7C66), Color(0xFF2BB38A))

@@ -2,8 +2,6 @@ package com.example.mycity.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Green of the Tatarstan flag as the base color, red as the accent
-
 val primaryLight = Color(0xFF1E6A4F)
 val onPrimaryLight = Color(0xFFFFFFFF)
 val primaryContainerLight = Color(0xFFA8F2CE)

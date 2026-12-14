@@ -65,7 +65,7 @@ class CityViewModelTest {
 
         viewModel.onScreenShown(CityScreen.Categories)
         assertFalse(viewModel.uiState.value.isShowingPlaces)
-        // The selected place is kept, so the details pane on large screens stays filled
+
         assertEquals(LocalPlacesDataProvider.allPlaces.last(), viewModel.uiState.value.currentPlace)
     }
 }

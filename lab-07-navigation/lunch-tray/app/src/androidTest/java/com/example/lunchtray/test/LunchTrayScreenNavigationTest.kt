@@ -101,7 +101,6 @@ class LunchTrayScreenNavigationTest {
         onNodeWithStringId(R.string.next).performScrollTo().performClick()
     }
 
-    // Menu buttons show their labels in uppercase, so the text is matched ignoring case
     private fun onNodeWithStringId(@StringRes id: Int): SemanticsNodeInteraction =
         composeTestRule.onNodeWithText(composeTestRule.activity.getString(id), ignoreCase = true)
 

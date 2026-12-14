@@ -14,7 +14,7 @@
         <item quantity="other">%d места</item>
     </plurals>
 
-    <!-- Категории -->
+
     <string name="category_sights">Достопримечательности</string>
     <string name="category_sights_short">Места</string>
     <string name="category_museums_short">Музеи</string>
@@ -31,7 +31,7 @@
     <string name="category_theaters">Театры и цирк</string>
     <string name="category_theaters_description">Вечер с оперой, спектаклем или представлением</string>
 
-    <!-- Достопримечательности -->
+
     <string name="kremlin_name">Казанский Кремль</string>
     <string name="kremlin_short">Белокаменная крепость — объект Всемирного наследия ЮНЕСКО</string>
     <string name="kremlin_address">ул. Кремлёвская</string>
@@ -57,7 +57,7 @@
     <string name="farmers_palace_address">ул. Федосеевская, 36</string>
     <string name="farmers_palace_description">Здание в стиле ампир построено в 2010 году на берегу Казанки рядом с Кремлём. В нём работает Министерство сельского хозяйства Республики Татарстан.\n\nГлавная деталь фасада — огромное бронзовое дерево в арке центрального входа. Особенно красиво здание выглядит вечером, когда включают подсветку.</string>
 
-    <!-- Музеи -->
+
     <string name="national_museum_name">Национальный музей Республики Татарстан</string>
     <string name="national_museum_short">Главный музей истории и культуры республики</string>
     <string name="national_museum_address">ул. Кремлёвская, 2</string>
@@ -83,7 +83,7 @@
     <string name="chak_chak_museum_address">ул. Парижской Коммуны, 18</string>
     <string name="chak_chak_museum_description">Частный музей в старинном доме недалеко от Старо-Татарской слободы. На экскурсии рассказывают о традициях татарского гостеприимства и о том, как готовят чак-чак.\n\nВ конце экскурсии гостей ждёт чаепитие с национальными сладостями.</string>
 
-    <!-- Парки и набережные -->
+
     <string name="kremlin_embankment_name">Кремлёвская набережная</string>
     <string name="kremlin_embankment_short">Прогулка вдоль Казанки под стенами Кремля</string>
     <string name="kremlin_embankment_address">Кремлёвская набережная</string>
@@ -104,7 +104,7 @@
     <string name="gorky_park_address">ул. Николая Ершова</string>
     <string name="gorky_park_description">Центральный парк культуры и отдыха — большой парк с длинными аллеями, детскими площадками и аттракционами.\n\nХороший выбор для неспешной прогулки, пикника или отдыха с детьми.</string>
 
-    <!-- Татарская кухня -->
+
     <string name="food_where">В татарских кафе, пекарнях и чайных города</string>
 
     <string name="echpochmak_name">Эчпочмак</string>
@@ -127,7 +127,7 @@
     <string name="talkysh_short">Воздушная сладость из муки, мёда и сахара</string>
     <string name="talkysh_description">Изысканная сладость, которую готовят вручную, вытягивая медово-сахарную массу с мукой в тонкие нити. Получается нежное лакомство, тающее во рту.\n\nТалкыш калеве удобно взять с собой в подарок.</string>
 
-    <!-- Театры и цирк -->
+
     <string name="opera_name">Театр оперы и балета им. Мусы Джалиля</string>
     <string name="opera_short">Главная музыкальная сцена республики</string>
     <string name="opera_address">пл. Свободы, 2</string>

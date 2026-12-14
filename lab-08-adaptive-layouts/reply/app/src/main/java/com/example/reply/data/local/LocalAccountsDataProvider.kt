@@ -18,10 +18,6 @@ package com.example.reply.data.local
 import com.example.reply.R
 import com.example.reply.data.Account
 
-/**
- * An static data store of [Account]s. This includes both [Account]s owned by the current user and
- * all [Account]s of the current user's contacts.
- */
 object LocalAccountsDataProvider {
     val defaultAccount = Account(-1, -1, -1, -1, R.drawable.avatar_1)
 
@@ -98,9 +94,6 @@ object LocalAccountsDataProvider {
         )
     )
 
-    /**
-     * Get the contact of the current user with the given [accountId].
-     */
     fun getContactAccountById(accountId: Long): Account {
         return allUserContactAccounts.firstOrNull { it.id == accountId }
             ?: allUserContactAccounts.first()
